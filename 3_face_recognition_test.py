@@ -3,7 +3,7 @@ import numpy as np
 
 model = cv2.face.LBPHFaceRecognizer_create()
 model.read("face_model.yml")
-label_map = {0: 'Aaradhya', 1: 'Ayush'}  # Update when adding new users
+label_map = {0:'Ayush'}  # Update when adding new users
 
 face_classifier = cv2.CascadeClassifier(
     cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
