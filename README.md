@@ -1,1 +1,1 @@
-This repo consists for all files used for a  IOT based Contactless  attendance systesm with rfid verification.
+This project implements a secure, automated attendance system using RFID authentication and real-time face recognition. It combines an ESP8266 microcontroller for RFID scanning with a Python–OpenCV based face recognition system running on a laptop to ensure that only authorized users are marked present.
